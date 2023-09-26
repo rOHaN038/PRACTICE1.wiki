@@ -5,6 +5,6 @@ ROHAN
 ## ROHAN
 
 
-|SL.NO||NAME||DIVISION|
-|------||----||------|
-|1||ROHAN||I|
+|SL.NO|NAME|DIVISION|
+|------|----|------|
+|1|ROHAN|I|
